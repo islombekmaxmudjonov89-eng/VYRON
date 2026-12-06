@@ -1,0 +1,19 @@
+{
+  "files": [
+    {
+      "name": "VYRON Studio — macOS",
+      "size": "DMG Installer",
+      "url": "studio/VYRON-Studio-macOS.dmg"
+    },
+    {
+      "name": "VYRON Studio — Linux",
+      "size": "DEB Package",
+      "url": "studio/VYRON-Studio-Linux.deb"
+    },
+    {
+      "name": "VYRON Studio — Windows",
+      "size": "EXE Installer",
+      "url": "studio/VYRON-Studio-Windows.exe"
+    }
+  ]
+}
